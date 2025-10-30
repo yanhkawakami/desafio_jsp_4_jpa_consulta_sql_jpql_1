@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Desafio Consulta Vendas",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Report (test 2)
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8080/sales/report?minDate=2022-05-01&maxDate=2022-05-31&name=odinson
+  body: none
+  auth: inherit
+}
+
+params:query {
+  minDate: 2022-05-01
+  maxDate: 2022-05-31
+  name: odinson
+}
+
+settings {
+  encodeUrl: true
+}

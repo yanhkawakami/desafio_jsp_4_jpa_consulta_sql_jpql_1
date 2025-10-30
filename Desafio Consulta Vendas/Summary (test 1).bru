@@ -1,0 +1,20 @@
+meta {
+  name: Summary (test 1)
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:8080/sales/summary?minDate=2022-01-01&maxDate=2022-06-30
+  body: none
+  auth: inherit
+}
+
+params:query {
+  minDate: 2022-01-01
+  maxDate: 2022-06-30
+}
+
+settings {
+  encodeUrl: true
+}
